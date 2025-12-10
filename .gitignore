@@ -1,0 +1,19 @@
+# Arquivos compilados
+*.o
+*.exe
+beemonitor
+
+# Diretórios de build
+obj/
+build/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos de output
+src/output/
